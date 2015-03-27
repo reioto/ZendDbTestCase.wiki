@@ -2,7 +2,7 @@
 
 ## how to use
 
-```
+```php:fooTest.php
 class fooTest extends \Zend\Db\TestCase 
 {
     public function getDataSet()
