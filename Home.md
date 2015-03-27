@@ -2,8 +2,7 @@
 
 ## how to use
 
-`
-class fooTest extends \Zend\Db\TestCase 
+`class fooTest extends \Zend\Db\TestCase 
 {
     public function getDataSet()
     {
@@ -38,5 +37,6 @@ The interface like Zend_Db(ZF1)
 * update($table, $params, $where)
 
 query func returns \PDO_Statement
+
 `$stmt = $this->query($sql)`
 
