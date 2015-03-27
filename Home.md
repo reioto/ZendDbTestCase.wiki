@@ -2,8 +2,7 @@
 
 ## how to use
 
-`
-
+```
 class fooTest extends \Zend\Db\TestCase 
 {
     public function getDataSet()
@@ -30,7 +29,7 @@ class fooTest extends \Zend\Db\TestCase
     }
 }
 
-`
+```
 
 ## feature
 
