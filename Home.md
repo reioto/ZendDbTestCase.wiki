@@ -2,7 +2,8 @@
 
 ## how to use
 
-`class fooTest extends \Zend\Db\TestCase 
+`
+class fooTest extends \Zend\Db\TestCase 
 {
     public function getDataSet()
     {
